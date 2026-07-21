@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>table</title>
+<style>
+  h1{
+    font-family:cursive;
+    text-align: center;
+  }
+    *{
+background-color: rgba(37, 33, 66, 0.627);
+    }
+
+      table,thead,td,th,tbody{
+        border: 2px solid rgb(0, 166, 255);
+        background-color:rgb(255, 255, 255);
+        font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        text-align: center;
+        margin: auto;
+    }
+
+  </style>
+  <body>
+
+    <h1> Normal table </h1>
+
+
+    <table>
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Age</th>
+          <th>Branch</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <tr>
+          <td>Bittu</td>
+          <td>22</td>
+          <td>CSE</td>
+        </tr>
+
+        <tr>
+          <td>Ram</td>
+          <td>21</td>
+          <td>ECE</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <br />
+    <br />
+    <br />
+    
+
+
+    <table>
+      <tbody>
+        <th>Product</th>
+        <th>Catagory</th>
+        <th>Price</th>
+
+        <tr>
+          <td>Laptop</td>
+          <td>Electronic</td>
+          <td>$800</td>
+
+          <tr>
+            <td>Bookshelf</td>
+            <td>Furniture</td>
+            <td>$150</td>
+            <tr>
+                <td>Coffee Maker</td>
+                <td>Appliances</td>
+                <td>$50</td>
+            </tr>
+          </tr>
+        </tr>
+    </tbody>
+    </table>
+
+    <br>
+    <br>
+    <br>
+
+
+    <table>
+        <thead>
+            <tr>
+                <th colspan="4">New Employeses Records</th>
+
+            </tr>
+
+            <tr>
+                <th>Name</th>
+                <th colspan="2">Jobs</th>
+                <th>Working Experience</th>
+            </tr>
+        </thead>
+
+        <tr>
+            <td>John</td>
+            <td>Software Engineer</td>
+            <td>Data Analyst</td>
+            <td rowspan="2">5 Years</td>
+
+        </tr>
+
+        <tr>
+            <td>Ale</td>
+            <td colspan="2">Senior WebDevloper</td>
+        </tr>
+
+        <tr>
+            <td>Jack</td>
+            <td>Junior Tech Writer</td>
+            <td>Blogger</td>
+            <td>6 Months</td>
+        </tr>
+    </table>
+
+    <br>
+    <br>
+    <br>
+    
+    <hr>
+
+    <br>
+    
+
+      <h1>These are the customize tables</h1>
+
+     <table>
+   <thead>
+    <tr>
+        <th rowspan="2">heading</th>
+        <th>Students</th>
+        <th colspan="3">Details</th>
+    </tr>
+
+    <tr>
+        <th>Id</th>
+        <th>Name</th>
+        <th>Department</th>
+        <th>Roll Number</th>
+    </tr>
+   </thead>
+
+
+   <tbody>
+    <tr>
+        <td rowspan="5">Studentlist</td>
+    </tr>
+
+    <tr>
+        <td>1</td>
+        <td>Mike</td>
+        <td>computer science</td>
+        <td>143</td>
+    </tr>
+
+
+
+    <tr>
+        <td>2</td>
+        <td>Eleven</td>
+        <td>Physcology</td>
+        <td>11</td>
+    </tr>
+  
+
+    <tr>
+        <td>3</td>
+        <td>dustin</td>
+        <td>Science</td>
+        <td>134</td>
+    </tr>
+
+
+
+    <tr>
+        <td>4</td>
+        <td>Lucas</td>
+        <td>communition</td>
+        <td>153</td>
+    </tr>
+   </tbody>
+</table>
+
+<br>
+<br>
+<br>
+
+
+<table>
+   <thead>
+    <tr>
+        <th colspan="6">Athletic day time table</th>
+    </tr>
+
+    <tr>
+        <th>Area</th>
+        <th>10 AM- 11 AM</th>
+        <th>11 AM- 12 AM</th>
+        <th>12 PM - 1 PM</th>
+        <th>1 PM - 2 PM</th>
+        <th>2 PM - 3 PM</th>
+    </tr>
+
+   </thead>
+
+
+   <tbody>
+    <tr>
+        <td rowspan="2">track</td>
+        <td>400m</td>
+        <td>20pm</td>
+        <td rowspan="3">Lunch</td>
+        <td>800m</td>
+        <td>100m</td>
+    </tr>
+
+
+    <tr>
+        <td>Hurdles</td>
+        <td>1500m</td>
+        <td>free</td>
+        <td>80m</td>
+        
+    </tr>
+
+    <tr>
+        <td>Fields</td>
+        <td>Discus</td>
+        <td>Javelin</td>
+        <td>Shot put</td>
+        <td> hammer throw</td>
+    </tr>
+
+
+   </tbody>
+
+
+
+</table>
+
+<br>
+<br>
+<br>
+
+<hr>
+
+
+<h1>These are the more customize tables</h1>
+
+
+<table>
+    <thead>
+        <tr>
+           <th rowspan="3">Day</th>
+           <th colspan="3">Seminar</th>
+        </tr>
+
+        <tr>
+            <th colspan="2">schedule</th>
+            <th rowspan="2"> Topic</th>
+        </tr>
+
+        <tr>
+            <th>Begin</th>
+            <th>End</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        <tr>
+            <td rowspan="2">Monday</td>
+            <td rowspan="2">8 AM</td>
+            <td rowspan="2">5 PM</td>
+            <td>Introduction to XML</td>
+          
+        </tr>
+
+        <tr>
+          <td>Validity:DTD and Relax NG</td>
+        </tr>
+
+
+     <tr>
+        <td rowspan="3">Tuesday</td>
+        <td>8 AM </td>
+        <td>11 Am</td>
+        <td rowspan="1">XP Path</td>
+
+     </tr>
+
+
+     <tr>
+        <td>11 AM</td>
+        <td>2 PM</td>
+        <td rowspan="2">XSL Transformation</td>
+     </tr>
+
+     <tr>
+        <td>2 PM</td>
+        <td>5 PM</td>
+       
+     </tr>
+
+
+     <tr>
+        <td>Wednesday</td>
+        <td>8 PM</td>
+        <td>12 PM</td>
+        <td>XML Formating object</td>
+     </tr>
+    </tbody>
+
+
+
+</table>
+
+
+
+<br>
+<br>
+<br>
+
+
+<table>
+    <thead>
+        <tr>
+            <th rowspan="2">State of health</th>
+            <th colspan="2">Fasting value</th>
+            <th>After Eating</th>
+        </tr>
+
+        <tr>
+            <th>Minimum</th>
+            <th>MAximum</th>
+            <th>2 hours after eating</th>
+        </tr>
+    </thead>
+
+
+    <tbody>
+        <tr>
+            <td>Healthy</td>
+            <td>70</td>
+            <td>100</td>
+            <td>less than -140</td>
+        </tr>
+
+        <tr>
+            <td>pre-diabetes</td>
+            <td>101</td>
+            <td>126</td>
+            <td>140 to 200</td>
+        </tr>
+
+        <tr>
+            <td>diabetes</td>
+            <td>More than 126</td>
+            <td>N/A </td>
+            <td>More than 200</td>
+        </tr>
+    </tbody>
+</table>
+
+
+<br>
+<br>
+<br>
+<hr>
+
+
+<h1>Time table</h1>
+
+<table>
+    <thead>
+        <tr>
+            <th colspan="7">BCA SEM-1 DIV-B</th>
+        </tr>
+
+        <tr>
+            <th>Time</th>
+            <th>Monday</th>
+            <th>Tuesday</th>
+            <th>Wednesday</th>
+            <th>Thurshday</th>
+            <th>Firday</th>
+            <th>Saturday</th>
+        </tr>
+
+        <tbody>
+            <tr>
+                <td>8:00 LAB-3</td>
+                <td>SJM/JSP</td>
+               <td>SJM/JSP</td>
+               <td>SJM/JSP</td>
+               <td>SJM/JSP</td>
+               <td>SJM/JSP</td>
+               <td>SJM/JSP</td>
+               
+            </tr>
+
+            <tr>
+                <td>9:00 LAB-3</td>
+                <td>PJP/PRP</td>
+                <td>BRB/NSR</td>
+                <td>PJP/PRP</td>
+                <td>BRB/NSR</td>
+                <td>PJA/PRP</td>
+                <td>BRB/NSR</td>
+            </tr>
+
+            <tr>
+                <td>10:00</td>
+                <td colspan="6" >RECESS</td>
+            </tr>
+
+
+            <tr>
+                <td>10:15 </td>
+                <td>FCO-PJA</td>
+                <td>MATH-GNR</td>
+                <td>FCO-PJA</td>
+                <td>MATH-GNR</td>
+                <td>FCO-PJA</td>
+                <td>MATH-GNR</td>
+            </tr>
+
+
+            <tr>
+                <td>12:15</td>
+                <td>ES-SGS</td>
+                <td>ENG-HGV</td>
+                <td>HCI-MYV</td>
+                <td>ES-SGS</td>
+                <td>ENG-HGV</td>
+                <td>HCI-MYV</td>
+
+            </tr>
+
+
+            <tr>
+                <td>12:15</td>
+                <td>OA-PBM</td>
+                <td>C-PRP</td>
+                <td>WEB-PBM</td>
+                <td>C-PRP</td>
+                <td>WEB-PBM</td>
+                <td>C-PRP</td>
+            </tr>
+        </tbody>
+    </thead>
+</table>
+
+<br>
+<br>
+<br>
+
+
+
+
+
+
+  </body>
+</html>
